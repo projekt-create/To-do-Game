@@ -132,7 +132,7 @@
 
     // button style
     border: 1px solid #525252;
-    border-radius: 15px;
+    border-radius: 6px;
     background: #fff;
     display: flex;
     align-items: center;
@@ -142,22 +142,21 @@
 
     // button text style
     color: #000000;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 600;
     line-height: 18px;
-    letter-spacing: 0em;
     text-align: center;
 
     // button :hover, :active style
 
     transition: all 0.3s ease-in-out;
     &:hover {
-        background: #001aff;
+        background: #000000;
         color: #fff;
     }
 
     &:active {
-        background: #001aff;
+        background: #000000;
         color: #fff;
     }
 }
@@ -167,7 +166,7 @@
 
     // input style
     border: 1px solid #525252;
-    border-radius: 15px;
+    border-radius: 10px;
     background: #fff;
     cursor: pointer;
     padding: 0px 10px;
@@ -178,7 +177,6 @@
     font-weight: 600;
     line-height: 18px;  
     letter-spacing: 0em;
-    text-align: center;
 
     // input :hover, :active, :focus style
 
@@ -202,7 +200,7 @@
 
     // input style
     border: 1px solid #525252;
-    border-radius: 15px;
+    border-radius: 8px;
     background: #fff;
     cursor: pointer;
     padding: 0px 10px;
@@ -263,4 +261,67 @@
         background: #000;
         color: #fff;
     }
+}
+
+// essy text style
+@mixin easy {
+
+    // essy text bg style
+    background: #3cff004b;
+    border-radius: 20px;
+    padding: 5px 12px;
+
+    // essy text style
+    color: #3cff00;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
+}
+
+// medium text style
+@mixin medium {
+
+    // medium text bg style
+    background: #ffff004b;
+    border-radius: 20px;
+    padding: 5px 12px;
+
+    // medium text style
+    color: #ffff00;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
+}
+
+// hard text style
+@mixin hard {
+
+    // hard text bg style
+    background: #ff00004b;
+    border-radius: 20px;
+    padding: 5px 12px;
+
+    // hard text style
+    color: #ff0000;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
+}
+
+// comment text style
+@mixin comment {
+
+    // comment text style
+    color: #535353;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
 }

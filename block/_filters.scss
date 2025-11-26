@@ -1,0 +1,126 @@
+.filters{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+
+    &__box{
+        width: 90%;
+        height: auto;
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+
+        &__wrapper{
+            width: auto;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        &__title{
+            font-size: 20px;
+            font-weight: 600;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #000;
+        }
+
+        &__buttons{
+            width: auto;
+            height: auto;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            &__button{
+                @include filters-button;
+                padding: 5px 10px;
+                border: 1px solid grey;
+            }
+        }
+
+        &__input{
+            @include search-input;
+            padding: 5px 10px;
+            border: 1px solid grey;
+        }
+    }
+
+    &__list{
+        width: 90%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+
+    .list{
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        &__left{
+            width: auto;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 10px;
+
+            &__title{
+                width: auto;
+                height: auto;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                &__name{
+                    font-size: 20px;
+                    font-weight: 600;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: #000;
+                }
+            }
+
+            &__task{
+                width: auto;
+                height: auto;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                &__description{
+                    font-size: 15px;
+                    font-weight: 600;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: #000;
+                }
+
+                &__tags{
+                    @include comment;
+                }
+            }
+        }
+
+        &__right{
+            width: auto;
+            height: auto;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+            &__button{
+                @include method-button;
+                font-size: 14px;
+                padding: 3px 5px;
+                border: 1px solid grey;
+            }
+        }
+    }
+}

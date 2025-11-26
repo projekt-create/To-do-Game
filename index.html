@@ -10,7 +10,93 @@
 <body>
 
     <div class="header">
-        
+        <h1 class="header__title">
+            To-do list Game
+        </h1>
+        <div class="header__list">
+            <p class="header__list__text">Home</p>
+            <p class="header__list__text">About</p>
+            <p class="header__list__text">Contact</p>
+        </div>
+        <div class="light">
+            <svg class="sun__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"></path></svg>
+            <svg class="moon__svg"
+            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.3807 2.01886C9.91573 3.38768 9 5.3369 9 7.49999C9 11.6421 12.3579 15 16.5 15C18.6631 15 20.6123 14.0843 21.9811 12.6193C21.6613 17.8537 17.3149 22 12 22C6.47715 22 2 17.5228 2 12C2 6.68514 6.14629 2.33869 11.3807 2.01886Z"></path></svg>
+        </div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <div class="contener">
+        <div class="left-box">
+            <div class="addtask">
+                <h2 class="addtask__title">
+                    Yangi vazifa qoshish
+                </h2>
+                <form class="addtask__form" id="form">
+                    <input type="text" name="task" class="addtask__form__input" id="name" placeholder="Masalan: Find the sword" required>
+                    <div class="addtask__form__box">
+                        <div class="addtask__form__dropdawn"
+                        id="dropdawn">  <p class="value">Tanla</p>
+                        <button type="button" class="addtask__form__dropdawn__easy" id="easy">Easy</button> <button type="button" class="addtask__form__dropdawn__medium" id="medium">Medium</button> <button class="addtask__form__dropdawn__hard" type="button" id="hard">Hard</button></div>
+                        <input type="text" class="addtask__form__input" id="tags" placeholder="Tags masalan: games, funny" required>
+                    </div>
+                    <input type="text" class="addtask__form__input" id="description" placeholder="Qisaqacha vazifa tafsiyasi ..." required>
+                </form>
+                <div class="addtask__box">
+                    <button class="addtask__box__button" id="submit">ADD TASK</button>
+                    <button class="addtask__box__button" id="unshift">RANDOM TASK</button>
+                    <button class="addtask__box__button" id="pop">CLEAR LAST</button>
+                    <button class="addtask__box__button" id="shift">CLEAR FIRST</button>
+                    <button class="addtask__box__button" id="uppercase">ALL UPPERCASE</button>
+                </div>
+            </div>
+            <div class="filters">
+                <div class="filters__box">
+                    <div class="filters__box__wrapper">
+                        <p class="filters__box__title">
+                            Filters
+                        </p>
+                        <div class="filters__box__buttons">
+                            <button class="filters__box__buttons__button" 
+                            id="filters-all">All</button>
+                            <button class="filters__box__buttons__button" id="filters-easy">Easy</button>
+                            <button class="filters__box__buttons__button" id="filters-medium">Medium</button>
+                            <button class="filters__box__buttons__button" id="filters-hard">Hard</button>
+                            <button class="filters__box__buttons__button" id="filters-completed">Completed</button>
+                        </div>
+                    </div>
+                    <input type="text" class="filters__box__input" id="search" placeholder="Search ">
+                </div>
+                <div class="filters__list" id="list">
+                </div>
+            </div>
+        </div>
+        <div class="reght-box">
+            <p class="statistics">Statistics</p>
+            <div class="totaltask">
+                <p class="totaltask__title">Total task</p>
+                <p class="totaltask__number" id="statistics-task">0</p>
+            </div>
+            <div class="esay">
+                <p class="esay__title">Easy</p>
+                <p class="esay__number" id="statistics-easy">0</p>
+            </div>
+            <div class="medium">
+                <p class="medium__title">Medium</p>
+                <p class="medium__number" id="statistics-medium">0</p>
+            </div>
+            <div class="hard">
+                <p class="hard__title">Hard</p>
+                <p class="hard__number" id="statistics-hard">0</p>
+            </div>
+            <div class="completed">
+                <p class="completed__title">Completed</p>
+                <p class="completed__number" id="statistics-completed">0</p>
+            </div>
+        </div>
     </div>
 
     <script src="script.js"></script>
