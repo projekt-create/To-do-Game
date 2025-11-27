@@ -83,7 +83,7 @@ a {
   fill: #ffd000;
 }
 .header .light .moon__svg {
-  visibility: hidden;
+  display: none;
   width: 40px;
   height: 40px;
   fill: #444444;
@@ -123,7 +123,7 @@ a {
   margin: 60px auto;
   display: flex;
   justify-content: space-between;
-  background-color: #E5E5E5;
+  background-color: inherit;
 }
 
 .left-box {
@@ -196,51 +196,37 @@ a {
   width: 100%;
   min-height: 35px;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   border: 1px solid #000;
   border-radius: 10px;
   cursor: pointer;
-  z-index: 1;
-}
-.left-box .addtask__form__dropdawn .value {
-  border: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  font-weight: 600;
+  padding: 10px;
   color: #000;
-  background: inherit;
-  z-index: 3;
-}
-.left-box .addtask__form__dropdawn__easy {
-  border: none;
-  display: none;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 600;
-  color: #2bff00;
-  background: inherit;
-  z-index: 3;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  background: #fff;
 }
-.left-box .addtask__form__dropdawn__medium {
-  border: none;
-  display: none;
-  font-size: 20px;
-  font-weight: 600;
-  color: #d9ff00;
-  background: inherit;
-  z-index: 3;
+.left-box .addtask__form__dropdawn:hover {
+  background: #000;
+  color: #fff;
 }
-.left-box .addtask__form__dropdawn__hard {
-  border: none;
-  display: none;
-  font-size: 20px;
+.left-box .addtask__form__dropdawn:active {
+  background: #000000;
+  color: #fff;
+}
+.left-box .addtask__form__dropdawn option {
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 18px;
   font-weight: 600;
-  color: #ff1100;
-  background: inherit;
-  z-index: 3;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
 }
 .left-box .addtask__box {
   width: 90%;
@@ -278,6 +264,74 @@ a {
 .left-box .addtask__box__button:active {
   background: #000000;
   color: #fff;
+}
+
+.prompt__wrapper {
+  width: 100%;
+  height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  position: absolute;
+  z-index: 998;
+}
+
+.prompt {
+  width: 50%;
+  height: 40vh;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 999;
+  background-color: #4e4e4e;
+  border-radius: 10px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.prompt .back {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  cursor: pointer;
+  font-size: 20 px;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+.prompt .back:hover {
+  color: #000;
+}
+.prompt__input {
+  width: 50%;
+  height: 35px;
+  border: 1px solid #525252;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  padding: 0px 10px;
+  color: #616161;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0em;
+  transition: all 0.3s ease-in-out;
+}
+.prompt__input:hover {
+  background: #000;
+  color: #fff;
+}
+.prompt__input:active {
+  background: #000000;
+  color: #fff;
+}
+.prompt__input:focus {
+  outline: none;
 }
 
 .filters {

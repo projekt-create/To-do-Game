@@ -50,54 +50,38 @@
                 width: 100%;
                 min-height: 35px;
                 display: flex;
-                flex-direction: column;
                 align-items: center;
                 justify-content: center;
                 border: 1px solid #000;
                 border-radius: 10px;
                 cursor: pointer;
-                z-index: 1;
+                padding: 10px;
+                color: #000;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 18px;
+                letter-spacing: 0em;
+                text-align: center;
+                transition: all 0.3s ease-in-out;
+                background: #fff;
 
-                .value{
-                    border: none;
-                    display: flex;
-                    align-items: center;
-                    justify-content: center;
-                    font-size: 20px;
-                    font-weight: 600;
-                    color: #000;
-                    background: inherit;
-                    z-index: 3;
+                &:hover{
+                    background: #000;
+                    color: #fff;
                 }
+                &:active{
+                    background: #000000;
+                    color: #fff;
+                }   
 
-                &__easy{
-                    border: none;
-                    display: none;
-                    font-size: 20px;
+                option{
+                    border-radius: 10px;
+                    color: #ffffff;
+                    font-size: 18px;
                     font-weight: 600;
-                    color: #2bff00;
-                    background: inherit;
-                    z-index: 3;
-                }
-
-                &__medium{
-                    border: none;
-                    display: none;
-                    font-size: 20px;
-                    font-weight: 600;
-                    color: #d9ff00;
-                    background: inherit;
-                    z-index: 3;
-                }
-
-                &__hard{
-                    border: none;
-                    display: none;
-                    font-size: 20px;
-                    font-weight: 600;
-                    color: #ff1100;
-                    background: inherit;
-                    z-index: 3;
+                    line-height: 18px;
+                    letter-spacing: 0em;
+                    text-align: center;
                 }
             }
         }
@@ -119,5 +103,53 @@
                 border: 1px solid grey;
             }
         }
+    }
+}
+
+.prompt__wrapper{
+    width: 100%;
+    height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(5px); 
+    position: absolute;
+    z-index: 998;
+}
+
+.prompt{
+    width: 50%;
+    height: 40vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 999;
+    background-color: #4e4e4e;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+    .back{
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        top: 10%;
+        right: 10%;
+        cursor: pointer;
+        font-size: 20   px;
+        color: #fff;
+        font-weight: 600;
+        transition: all 0.3s ease-in-out;
+        &:hover{
+            color: #000;
+        }
+    }
+
+    &__input{
+        width: 50%;
+        height: 35px;
+        @include form-input;
     }
 }
